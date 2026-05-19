@@ -1,5 +1,14 @@
- 
+  
+
+
 ### Total 42 unit Rafale varian F4 — terdiri dari 30 unit Rafale C (kursi tunggal) dan 12 unit Rafale B (kursi ganda).
+
+Detail kontrak pertahanan hampir tidak pernah dipublikasikan penuh ke publik — itu standar di semua negara, bukan hanya Indonesia.
+
+ 
+- Yang **terkonfirmasi publik**: 42 unit Rafale F4, nilai kontrak ~US$8,1 miliar, jadwal pengiriman
+- Yang **tidak terkonfirmasi**: detail spesifik senjata, targeting pod, sistem elektronik yang masuk paket
+
 
 - Kontrak dibagi tiga tahap: 6 unit pertama, kemudian 18 unit Agustus 2023, dan 18 unit terakhir Januari 2024.
 

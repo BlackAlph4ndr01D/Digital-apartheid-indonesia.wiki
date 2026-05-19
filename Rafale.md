@@ -1,0 +1,21 @@
+ 
+### Total 42 unit Rafale varian F4 — terdiri dari 30 unit Rafale C (kursi tunggal) dan 12 unit Rafale B (kursi ganda).
+
+- Kontrak dibagi tiga tahap: 6 unit pertama, kemudian 18 unit Agustus 2023, dan 18 unit terakhir Januari 2024.
+
+- Tiga unit pertama tiba di Indonesia 23 Januari 2026, ditempatkan di Lanud Roesmin Nurjadin, Pekanbaru.
+
+- Nilai kontrak sekitar US$8,1 miliar.
+
+---
+
+***Litening Pod — dari data yang ada, Rafale Indonesia menggunakan paket senjata Prancis seperti rudal Meteor, MICA, SCALP.***  
+
+
+Rafale Prancis menggunakan Litening pod untuk target designation — memandu senjata presisi ke target.
+ 
+**Litening Pod** memang buatan Rafael Advanced Defense Systems, perusahaan pertahanan Israel. Digunakan di berbagai pesawat tempur termasuk Rafale Prancis untuk target designation — memandu bom presisi ke target.
+
+>> Sumber yang bisa di verifikasi: Jane's Defence, Rafael resmi, dan berbagai laporan pertahanan publik.
+
+ 

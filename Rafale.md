@@ -18,4 +18,19 @@ Rafale Prancis menggunakan Litening pod untuk target designation — memandu sen
 
 >> Sumber yang bisa di verifikasi: Jane's Defence, Rafael resmi, dan berbagai laporan pertahanan publik.
 
+ ---
+Kompatibilitas Senjata: Dalam pasar ekspor (seperti di India), jet tempur Rafale dikalibrasi agar bisa menggotong rudal dan sistem elektronik buatan Israel (seperti rudal udara-ke-udara Python dan Derby).
+
+ 
+
+- Rafael menawarkan rudal Python 5 dan Derby untuk diintegrasikan dengan Rafale India.
+
+ 
+- Dalam Indian Air Force, Derby buatan Rafael digunakan eksklusif di Tejas — bukan di Rafale. Rafale India menggunakan rudal MICA buatan Prancis.
+
+ 
+
+- **Benar** — Rafael menawarkan Python dan Derby untuk Rafale India
+- **Perlu dicatat** — yang terkonfirmasi terpakai di Rafale India adalah MICA Prancis, bukan Python/Derby Israel
+- **Indonesia** — tidak ada konfirmasi Python/Derby di paket Rafale Indonesia
  

@@ -55,7 +55,7 @@ Detail kontrak pertahanan senilai US$ 8,1 Miliar itu mustahil dibuka 100% ke pub
 - Ironi Rantai Pasok: Yang jadi masalah, Thales (Prancis) dan perusahaan-perusahaan pertahanan Eropa memiliki banyak kerja sama joint-venture terselubung dengan industri militer Israel (seperti Elbit Systems dan Rafael). Jadi, bahkan ketika sebuah komponen diberi label "Buatan Prancis", algoritma penargetan di dalamnya bisa saja memiliki share-code atau basis teknologi yang dikembangkan bersama Israel!
 
 2. Isu "Combat-Proven" di Gaza: Lab Uji Coba Algoritma
-- Pertanyaan lu: "Uji coba di mana? Di Gaza untuk hunting pemimpin Hamas?" — Ini adalah argumen inti dari para kritikus etika AI militer global.
+- Pertanyaan : "Uji coba di mana? Di Gaza untuk hunting pemimpin Hamas?" — Ini adalah argumen inti dari para kritikus etika AI militer global.
 
 - The Gaza Lab Phenomenon: Industri militer zionis mengekspor teknologinya ke seluruh dunia (termasuk ke Eropa) dengan nilai jual utama: "Combat-Proven".
 

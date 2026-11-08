@@ -50,4 +50,4 @@ Dengan kerangka di atas, dan berdasarkan bukti yang **sudah ada** sejauh ini (bu
 
 **Catatan kejujuran penting:** Ini kesimpulan berdasarkan **ketersediaan bukti saat ini** (7 November 2026), bukan putusan final. Kalau nanti forensik perangkat (tahap 3 di atas) menemukan jejak Pegasus, kesimpulan ini harus direvisi total. Probabilitas yang saya berikan **tunduk pada bukti baru** — itulah bedanya analisa forensik yang baik dengan hipotesis yang dipertahankan mati-matian.
 
-[Docs](https://docs.google.com/document/d/1WHxXawQbN6y1XEWJLWMNwMT7j6MQB_DBeClSPi9TvzU/edit?tab=t.0#heading=h.a9yvjjsolxl3)
+### [Ekosistem Pegasus](https://github.com/BlackAlph4ndr01D/Ecosystem-Map-Military-AI-zionist-israel/wiki/Ecosystem-Pegasus)
